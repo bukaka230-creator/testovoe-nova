@@ -1,0 +1,9 @@
+.env
+.DS_Store
+service_account.json
+local_data/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
